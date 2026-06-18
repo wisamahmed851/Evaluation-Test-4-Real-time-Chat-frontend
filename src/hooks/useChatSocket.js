@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { socket } from '../services/socket';
 
-
+// getting the session id from the local storage
 function getSessionId() {
   const existing = sessionStorage.getItem('skybotSessionId');
 
@@ -13,7 +13,7 @@ function getSessionId() {
 
   return id;;
 }
-
+// main socket connection and chatting function
 export default function useChatSocket() {
   const sessionIdRef = useRef(getSessionId());
 

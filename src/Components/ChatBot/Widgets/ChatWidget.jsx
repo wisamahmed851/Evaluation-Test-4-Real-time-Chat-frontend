@@ -2,10 +2,7 @@ import { useState } from 'react';
 import { PlaneIcon, XIcon } from './icons';
 import ChatBot from '../ChatBot';
 
-// Mount this once near the root of your app, e.g. in App.js:
-//   import ChatWidget from './components/ChatBot/ChatWidget';
-//   ...
-//   <ChatWidget />
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
 

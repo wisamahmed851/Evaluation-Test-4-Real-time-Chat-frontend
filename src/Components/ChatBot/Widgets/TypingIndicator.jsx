@@ -5,8 +5,7 @@ const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const FLAP_COUNT = 3;
 const randomChar = () => CHARS[Math.floor(Math.random() * CHARS.length)];
 
-// Signature element: a tiny split-flap "departure board" readout instead of
-// generic bouncing dots — a small nod to the airport this assistant lives in.
+
 export default function TypingIndicator() {
   const [flaps, setFlaps] = useState(() => Array.from({ length: FLAP_COUNT }, randomChar));
 

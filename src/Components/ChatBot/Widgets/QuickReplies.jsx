@@ -1,5 +1,3 @@
-// Edit the `value` strings below to match the exact training phrases of your
-// Dialogflow intents (BookFlight, FlightStatus, ManageBooking, BaggageInfo, ...).
 const SUGGESTIONS = [
   { label: 'Book a flight', value: 'I want to book a flight' },
   { label: 'Flight status', value: 'Check my flight status' },

@@ -1,6 +1,3 @@
-// Tiny dependency-free icon set used across the chat widget.
-// Swap these for an icon library (e.g. lucide-react) any time — they're plain SVGs.
-
 export function PlaneIcon({ className = 'h-5 w-5' }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">

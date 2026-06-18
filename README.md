@@ -37,8 +37,6 @@ frontend/
 │   │   └── useChatSocket.js             # Socket.io connection + message state
 │   ├── services/
 │   │   └── socket.js                    # Socket.io client instance
-│   ├── utils/
-│   │   └── chatHelpers.js               # Message formatting utilities
 │   ├── App.jsx
 │   └── main.jsx
 ├── .env
